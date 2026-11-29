@@ -1,0 +1,27 @@
+{
+  "id": "ahp-agent-sessions",
+  "originalLanguage": "pt-br",
+  "date": "2026-11-29",
+  "tags": [
+    "agents",
+    "platforms",
+    "governance"
+  ],
+  "versions": {
+    "en": {
+      "title": "Agent Host Protocol (AHP): when the agent session no longer belongs to the interface",
+      "kind": "translation",
+      "translatedFrom": "pt-br",
+      "reviewStatus": "unreviewed"
+    },
+    "pt-br": {
+      "title": "Agent Host Protocol (AHP): quando a sessão do agente deixa de pertencer à interface",
+      "kind": "original"
+    }
+  },
+  "cover": {
+    "en": "ahp-agent-session-en.jpg",
+    "pt-br": "ahp-agent-session-pt.jpg"
+  },
+  "images": []
+}
