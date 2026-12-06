@@ -1,0 +1,30 @@
+{
+  "id": "enterprise-ai-operating-model",
+  "originalLanguage": "pt-br",
+  "date": "2026-12-06",
+  "tags": [
+    "platforms",
+    "governance"
+  ],
+  "series": {
+    "id": "enterprise-ai-decisions",
+    "part": 5
+  },
+  "versions": {
+    "pt-br": {
+      "title": "Quem é dono da IA corporativa? Operating model, Platform Engineering e decisões de investimento",
+      "kind": "original"
+    },
+    "en": {
+      "title": "Who owns enterprise AI? Operating models, platform engineering and investment decisions",
+      "kind": "translation",
+      "translatedFrom": "pt-br",
+      "reviewStatus": "unreviewed"
+    }
+  },
+  "cover": {
+    "pt-br": "enterprise-ai-operating-model-pt-br.jpg",
+    "en": "enterprise-ai-operating-model-en.jpg"
+  },
+  "images": []
+}
